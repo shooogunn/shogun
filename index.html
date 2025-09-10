@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SHOGUN - Welcome</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="landing">
+
+  <!-- ❄️ หิมะ -->
+  <div class="snow"></div>
+
+  <!-- คำว่า SHOGUN -->
+  <div class="center-text">
+    <h1 id="shogun-btn">SHOGUN</h1>
+  </div>
+
+  <script>
+    // 🎆 เอฟเฟคตอนกด
+    document.getElementById("shogun-btn").addEventListener("click", () => {
+      document.body.classList.add("fade-out");
+      setTimeout(() => {
+        window.location.href = "home.html";
+      }, 800);
+    });
+  </script>
+</body>
+</html>

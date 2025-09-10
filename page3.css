@@ -1,0 +1,155 @@
+/* 🎨 หน้า Fashion */
+body.fashion-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #89f7fe, #66a6ff);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  font-family: "Arial", sans-serif;
+  position: relative;
+}
+
+/* ปุ่ม Home โมเดิร์น */
+.btn-home {
+  text-decoration: none;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: white;
+  padding: 12px 25px;
+  border-radius: 12px;
+  font-weight: bold;
+  font-size: 1.1rem;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.25);
+  transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
+}
+
+.btn-home:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.35);
+  background: linear-gradient(135deg, #2575fc, #6a11cb);
+}
+
+/* Header */
+.fashion-header {
+  text-align: center;
+  margin-top: 80px;
+  margin-bottom: 60px;
+}
+
+.fashion-header h1 {
+  font-size: 4.5rem;
+  color: #1e3a8a;
+  margin-bottom: 20px;
+  text-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.fashion-header p {
+  font-size: 1.5rem;
+  color: #374151;
+  opacity: 0.9;
+}
+
+/* Gallery */
+.fashion-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+  width: 100%;
+  max-width: 1400px;
+  padding-bottom: 60px;
+}
+
+.gallery-item {
+  overflow: hidden;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+  background: #fff;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.gallery-item:hover {
+  transform: translateY(-12px) scale(1.05);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.35);
+}
+
+.gallery-item:hover img {
+  transform: scale(1.15);
+}
+
+/* ======================== */
+/* Responsive Design */
+
+/* Desktop: 1440px */
+@media screen and (max-width: 1440px) {
+  .fashion-header h1 {
+    font-size: 4.5rem;
+  }
+  .fashion-header p {
+    font-size: 1.5rem;
+  }
+  .fashion-gallery {
+    gap: 30px;
+  }
+}
+
+/* Tablet: 768px */
+@media screen and (max-width: 768px) {
+  body.fashion-page {
+    padding: 30px 15px;
+  }
+
+  .fashion-header h1 {
+    font-size: 3.5rem;
+  }
+
+  .fashion-header p {
+    font-size: 1.3rem;
+  }
+
+  .fashion-gallery {
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+  }
+
+  .btn-home {
+    padding: 10px 20px;
+    font-size: 1rem;
+  }
+}
+
+/* Mobile: 440px */
+@media screen and (max-width: 440px) {
+  body.fashion-page {
+    padding: 20px 10px;
+  }
+
+  .fashion-header h1 {
+    font-size: 2.2rem;
+  }
+
+  .fashion-header p {
+    font-size: 1rem;
+  }
+
+  .fashion-gallery {
+    grid-template-columns: 1fr; /* รูปเต็มความกว้าง */
+    gap: 15px;
+  }
+
+  .gallery-item {
+    border-radius: 15px;
+  }
+
+  .btn-home {
+    padding: 8px 15px;
+    font-size: 0.9rem;
+  }
+}

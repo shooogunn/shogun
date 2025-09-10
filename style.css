@@ -1,0 +1,116 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Arial", sans-serif;
+}
+
+/* Body landing */
+body.landing {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #001f3f;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Center text */
+.center-text h1 {
+  font-size: 5rem;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.4s, color 0.4s;
+  text-shadow: 0 0 20px rgba(255,255,255,0.6);
+  z-index: 2;
+  position: relative;
+}
+
+.center-text h1:hover {
+  transform: scale(1.1);
+  color: #00d4ff;
+}
+
+/* ❄️ หิมะ pure CSS */
+.snow, .snow::before, .snow::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: radial-gradient(2px 2px at 10px 20px, white, transparent),
+                    radial-gradient(2px 2px at 30px 40px, white, transparent),
+                    radial-gradient(2px 2px at 50px 60px, white, transparent),
+                    radial-gradient(2px 2px at 70px 80px, white, transparent),
+                    radial-gradient(2px 2px at 90px 100px, white, transparent);
+  background-size: 100px 100px;
+  animation: snow 10s linear infinite;
+}
+
+.snow::before {
+  animation-duration: 15s;
+  opacity: 0.6;
+}
+
+.snow::after {
+  animation-duration: 20s;
+  opacity: 0.3;
+}
+
+@keyframes snow {
+  from { transform: translateY(0); }
+  to { transform: translateY(100%); }
+}
+
+/* Fade out effect */
+.fade-out {
+  animation: fadeOut 0.8s forwards;
+}
+
+@keyframes fadeOut {
+  to { opacity: 0; transform: scale(1.1); }
+}
+
+/* Header, Main */
+header, main {
+  padding: 20px;
+  text-align: center;
+}
+
+/* ======================= */
+/* Responsive Design */
+
+/* Desktop: 1440px */
+@media screen and (max-width: 1440px) {
+  .center-text h1 {
+    font-size: 5rem;
+  }
+}
+
+/* Tablet: 768px */
+@media screen and (max-width: 768px) {
+  body.landing {
+    padding: 0 20px;
+  }
+
+  .center-text h1 {
+    font-size: 3.5rem;
+    text-align: center;
+  }
+}
+
+/* Mobile: 440px */
+@media screen and (max-width: 440px) {
+  .center-text h1 {
+    font-size: 2.5rem;
+    text-align: center;
+    padding: 0 10px;
+  }
+
+  .snow, .snow::before, .snow::after {
+    background-size: 70px 70px; /* ปรับหิมะให้เล็กลงสำหรับมือถือ */
+  }
+}

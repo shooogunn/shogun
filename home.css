@@ -1,0 +1,68 @@
+/* 🌌 พื้นหลังหน้า Home */
+body.home-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(135deg, #001f3f, #3b5998, #6a5acd);
+  color: white;
+  text-align: center;
+}
+
+/* Header */
+.header {
+  padding: 50px 20px 20px;
+}
+
+.header h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+  text-shadow: 0 0 15px rgba(255,255,255,0.7);
+}
+
+.header p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+/* เนื้อหากลาง */
+.main-content {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+/* Card Menu */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+  width: 80%;
+  max-width: 900px;
+}
+
+.card {
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.3);
+  padding: 40px 20px;
+  border-radius: 15px;
+  text-decoration: none;
+  color: white;
+  font-size: 1.2rem;
+  transition: transform 0.3s, background 0.3s;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  background: rgba(255,255,255,0.2);
+}
+
+/* Footer */
+.footer {
+  padding: 15px;
+  font-size: 0.9rem;
+  opacity: 0.8;
+  background: rgba(0,0,0,0.3);
+}

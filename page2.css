@@ -1,0 +1,121 @@
+/* 🌸 หน้า Profile */
+body.profile-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #f0f4ff, #dbeafe);
+  font-family: "Arial", sans-serif;
+  padding: 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* ปุ่มกลับบ้าน */
+.back-home {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  z-index: 2;
+}
+
+.back-home a {
+  text-decoration: none;
+  background: #3b5998;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.back-home a:hover {
+  background: #1d3557;
+}
+
+/* การ์ดโปรไฟล์ */
+.profile-card {
+  display: flex;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  max-width: 700px;
+  width: 100%;
+  overflow: hidden;
+  animation: fadeIn 1s ease;
+  z-index: 2;
+  position: relative;
+}
+
+/* รูปโปรไฟล์ */
+.profile-img {
+  flex: 1;
+  background: #e5e7eb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+.profile-img img {
+  width: 100%;
+  max-width: 220px;
+  border-radius: 50%;
+  border: 5px solid #3b5998;
+  object-fit: cover;
+}
+
+/* ข้อมูลโปรไฟล์ */
+.profile-info {
+  flex: 2;
+  padding: 30px;
+  text-align: left;
+}
+
+.profile-info h2 {
+  margin-bottom: 15px;
+  color: #3b5998;
+}
+
+.profile-info p {
+  margin: 10px 0;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ❄️ หิมะ pure CSS */
+.snow, .snow::before, .snow::after {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-image: radial-gradient(2px 2px at 10px 20px, white, transparent),
+                    radial-gradient(2px 2px at 30px 40px, white, transparent),
+                    radial-gradient(2px 2px at 50px 60px, white, transparent),
+                    radial-gradient(2px 2px at 70px 80px, white, transparent),
+                    radial-gradient(2px 2px at 90px 100px, white, transparent);
+  background-size: 100px 100px;
+  animation: snow 10s linear infinite;
+  z-index: 1;
+}
+
+.snow::before {
+  animation-duration: 15s;
+  opacity: 0.6;
+}
+
+.snow::after {
+  animation-duration: 20s;
+  opacity: 0.3;
+}
+
+@keyframes snow {
+  from { transform: translateY(0); }
+  to { transform: translateY(100%); }
+}
